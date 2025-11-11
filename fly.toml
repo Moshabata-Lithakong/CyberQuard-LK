@@ -1,0 +1,9 @@
+app = "cybersecurity-quiz-app"
+primary_region = "jnb"
+
+[build]
+  image = "nginx:stable-alpine"
+
+[http_service]
+  internal_port = 80
+  force_https = true
