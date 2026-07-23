@@ -1,16 +1,44 @@
-# cybersecurity_quiz_app
 
-A new Flutter project.
+🛡️ Cybersecurity Quiz App
 
-## Getting Started
+An AI-powered, gamified learning platform that makes cybersecurity education interactive, adaptive, and engaging for users of all levels.
 
-This project is a starting point for a Flutter application.
+🚀 Live Demo 
 
-A few resources to get you started if this is your first Flutter project:
+https://cybersecurity-quiz-app-4ftyi53uo.vercel.app/
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🧠 AI Integration
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+· Adaptive Difficulty: AI adjusts question complexity in real-time based on user performance
+· Intelligent Feedback: Personalized explanations for wrong answers using AI-generated insights
+· Learning Paths: Custom quiz sequences tailored to individual knowledge gaps
+· Natural Language Processing: Users can ask questions and get instant AI-powered responses
+
+🛠️ Tech Stack
+
+· Frontend: JavaScript / React
+· Backend: Node.js / Express
+· Deployment: Vercel
+. Database: MongoDB 
+· AI: OpenAI API / Custom ML models
+
+✨ Key Features
+
+· Interactive quiz interface with AI-powered instant feedback
+· Progress tracking and detailed score analytics
+· Multiple cybersecurity categories (network security, ethical hacking, compliance, etc.)
+· AI-generated daily challenges
+· Responsive design for desktop and mobile
+
+📦 Installation
+
+```bash
+git clone [your-repo-link]
+cd cybersecurity-quiz-app
+npm install
+npm start
+```
+
+📚 The Startup
+
+This app was created for CyberShield Academy, an ed-tech startup focused on making cybersecurity training accessible and engaging for African professionals and students. The startup aims to bridge the cybersecurity skills gap on the continent by leveraging AI to personalize learning experiences and reduce the cost barrier to quality education.
